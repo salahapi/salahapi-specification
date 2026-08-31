@@ -10,7 +10,7 @@ When properly defined through SalahAPI, applications can understand and interact
 
 ## Current Version
 
-The current version of the SalahAPI Specification is [1.0](versions/1.0.md).
+The current version of the SalahAPI Specification is [1.1](versions/1.1.md).
 
 
 ## Versioning

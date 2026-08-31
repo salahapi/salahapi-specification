@@ -1,16 +1,16 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://salahapi.com/schemas/1.0.schema.json",
-  "title": "SalahAPI 1.0",
-  "description": "JSON Schema for SalahAPI 1.0 Specification - A standard format for Islamic prayer times data",
+  "$id": "https://salahapi.com/schemas/1.1.schema.json",
+  "title": "SalahAPI 1.1",
+  "description": "JSON Schema for SalahAPI 1.1 Specification - A standard format for Islamic prayer times data",
   "type": "object",
   "required": ["salahapi", "info"],
   "properties": {
     "salahapi": {
       "type": "string",
       "description": "The version of the SalahAPI Specification being used",
-      "pattern": "^1\\.0(\\.\\d+)?$",
-      "examples": ["1.0", "1.0.0"]
+      "pattern": "^1\\.1(\\.\\d+)?$",
+      "examples": ["1.1", "1.1.0"]
     },
     "info": {
       "$ref": "#/definitions/InfoObject"
@@ -150,7 +150,12 @@
         },
         "asrCalculationMethod": {
           "type": "string",
-          "description": "Method for calculating Asr",
+          "description": "Method for calculating Asr Athan and, when asrIqamaCalculationMethod is omitted, Asr Iqama",
+          "enum": ["standard", "hanafi"]
+        },
+        "asrIqamaCalculationMethod": {
+          "type": "string",
+          "description": "Method for calculating Asr Iqama; defaults to asrCalculationMethod when omitted",
           "enum": ["standard", "hanafi"]
         },
         "highLatitudeAdjustment": {

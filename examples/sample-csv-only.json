@@ -1,6 +1,6 @@
 {
-  "$schema": "../versions/1.0.schema.json",
-  "salahapi": "1.0",
+  "$schema": "../versions/1.1.schema.json",
+  "salahapi": "1.1",
   "info": {
     "title": "Masjid Al-Noor Prayer Times",
     "description": "Static prayer times schedule for the year 2025",
